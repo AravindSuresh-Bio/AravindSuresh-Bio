@@ -23,7 +23,6 @@ Biotechnology graduate and **MSc Bioinformatics** student at the **University of
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
 | **[ageing-atlas](https://github.com/AravindSuresh-Bio/ageing-atlas)** | Multi-cohort human ageing RNA-seq pipeline (**8 cohorts, 456 samples**): decoy-aware GRCh38/GENCODE v47 Salmon quantification with node-local scratch streaming on BluePebble HPC | Snakemake • SLURM • Python • fastp • Salmon |
-| **[Pixel-DNA](https://github.com/AravindSuresh-Bio/Pixel-DNA)** | Hybrid **Python + C++** FASTQ-to-PNG genomic visualization and restoration tool with snake-scan encoding, quality-to-saturation mapping, and `.hdr` sidecar metadata | Python • C++ • NumPy • Biopython • Pillow |
 | **[bristol-meat-mystery](https://github.com/AravindSuresh-Bio/bristol-meat-mystery)** | Reproducible foodborne outbreak analysis of **100 bacterial DNA sequences** across 8 outlets (ORF translation, BLASTP, PCoA clustering, phylogenetics) | Bash • R • Python • Conda |
 | **[ENGIN](https://github.com/AravindSuresh-Bio/ENGIN)** | Streaming UDP socket architecture prototype exploring real-time host-vs-non-host read filtering workflows (GPL-3.0, includes demo video) | Python • UDP Streaming • FASTQ/FASTA |
 
