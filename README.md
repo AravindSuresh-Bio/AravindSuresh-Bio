@@ -24,8 +24,10 @@ Biotechnology graduate and **MSc Bioinformatics** student at the **University of
 
 | Repository | Pull Request | Status | Summary |
 | :--- | :--- | :---: | :--- |
+| **`nf-core/modules`** | [#14661](https://github.com/nf-core/modules/pull/14661) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | Ported `openms/featurelinkerunlabeledkd` (`bioconda::openms=3.6.0`) with collision guards, EDAM ontologies & deterministic `nf-test` snapshot (Closes #11296; completes #11290 8/8; 22/22 CI checks) |
 | **`nf-core/metatdenovo`** | [#671](https://github.com/nf-core/metatdenovo/pull/671) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | Added `test_cluster_identity` profile & `nf-test` snapshot for `--cluster_min_seq_id = 0.995` (Closes #533; 19/19 CI checks, 355/355 lint checks) |
 | **`MRCIEU/TwoSampleMR`** | [#720](https://github.com/MRCIEU/TwoSampleMR/pull/720) | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square) | Fixed finite-sample `qnorm()` vs. Student's *t* CI/`p`-value mismatch in `mr_mode()` (Closes #558; 5/5 tests, 24 assertions in Docker R) |
+| **`bioconda/bioconda-recipes`** | [#74218](https://github.com/bioconda/bioconda-recipes/pull/74218) | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square) | Migrated `pyham` (2.0.1) & `mimeo` (1.2.1) recipes to sha-less PyPI source URLs for autobump compatibility (Refs #49244; 6/6 CI checks passing) |
 | **`nf-core/modules`** | [#14648](https://github.com/nf-core/modules/pull/14648) | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square) | Refactored `angsd/dosaf` tests off `${launchDir}` writes via `collectFile` (Part of #13423; 15/15 `nf-test` Docker tests) |
 
 ---
